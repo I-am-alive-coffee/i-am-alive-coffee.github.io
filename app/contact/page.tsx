@@ -30,7 +30,7 @@ export default async function ContactPage() {
 
   const GoogleMapEmbed = () => (
     <div className="mb-[70px] leading-7">
-      <h2 className="mb-8 text-header-2 font-semibold leading-none">Find us</h2>
+      <h2 className="text-header-2 mb-8 leading-none font-semibold">Find us</h2>
       <p className="leading-7">
         At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium
         voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati
@@ -46,7 +46,7 @@ export default async function ContactPage() {
         referrerPolicy="no-referrer-when-downgrade"
         className="mt-2.5"
       ></iframe>
-      <h3 className="mt-2.5 text-header-3 font-semibold">Our location</h3>
+      <h3 className="text-header-3 mt-2.5 font-semibold">Our location</h3>
       <p>12190 Beahan Street 59025</p>
       <p>West Virginia</p>
       <p>(979) 541-3809</p>
@@ -64,7 +64,7 @@ export default async function ContactPage() {
         page.metafields?.filter((metafield) => metafield?.key === 'multiple_text_contact').length >
           0 && (
           <>
-            <h2 className="mb-8 text-header-2 font-semibold leading-none">
+            <h2 className="text-header-2 mb-8 leading-none font-semibold">
               Something else from metafields
             </h2>
             <Prose

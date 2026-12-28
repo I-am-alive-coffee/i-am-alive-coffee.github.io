@@ -21,7 +21,7 @@ function PathFilterItem({ item }: { item: PathFilterItem }) {
       <DynamicTag
         href={createUrl(item.path, newParams)}
         className={clsx(
-          'w-full text-sm leading-tight underline-offset-4 hover:text-main-red-barn',
+          'hover:text-main-red-barn w-full text-sm leading-tight underline-offset-4',
           {
             'text-main-red-barn underline underline-offset-4': active
           }

@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/next';
 import clsx from 'clsx';
 
 import Cart from 'components/cart';
@@ -83,6 +84,7 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
           </main>
           <Footer />
         </Providers>
+        <Analytics />
       </body>
     </html>
   );

@@ -9,10 +9,10 @@ export default function Featuredproducts({ products }: { products: Product[] }) 
     <>
       <section className="container mx-auto my-[70px] max-w-[1140px]">
         <div className="px-2.5">
-          <h2 className="mb-2.5 text-center text-header-2 font-semibold leading-none">
+          <h2 className="text-header-2 mb-2.5 text-center leading-none font-semibold">
             Featured Products
           </h2>
-          <h3 className="mx-auto max-w-3xl text-center text-header-3 leading-none">
+          <h3 className="text-header-3 mx-auto max-w-3xl text-center leading-none">
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
             incididunt ut labore et dolore magna aliqua.
           </h3>
