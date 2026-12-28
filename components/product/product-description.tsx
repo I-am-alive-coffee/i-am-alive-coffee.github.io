@@ -10,7 +10,7 @@ export function ProductDescription({ product }: { product: Product }) {
     <>
       <div className="mb-6 flex flex-col border-b pb-6">
         <h1 className="mb-3 text-5xl font-medium">{product.title}</h1>
-        <div className="mr-auto w-auto rounded-full bg-secondary-light-blue p-2 text-sm leading-none text-white">
+        <div className="bg-secondary-light-blue mr-auto w-auto rounded-full p-2 text-sm leading-none text-white">
           <Price
             amount={product.priceRange.maxVariantPrice.amount}
             currencyCode={product.priceRange.maxVariantPrice.currencyCode}
